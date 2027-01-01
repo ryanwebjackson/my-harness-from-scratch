@@ -1,3 +1,7 @@
+from typing import Any
+
+from harness import AssistantTurn, Harness, Message, Tool, ToolCall
+
 # --- A scripted fake model for testing ---
 
 class FakeModel:
